@@ -39,8 +39,9 @@
         }
 
         .logo-container img {
-            max-width: 500px;
+            max-width: 100%; /* Changed from 500px to be responsive */
             height: auto;
+            padding: 10px;
         }
 
         header h1 {
@@ -401,6 +402,10 @@
 
             section {
                 padding: 20px;
+            }
+
+            .side-effects-images {
+                grid-template-columns: 1fr; /* Stack images on mobile */
             }
         }
 
